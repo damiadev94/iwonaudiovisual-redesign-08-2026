@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed, JetBrains_Mono } from "next/font/google";
-import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
 
 const barlow = Barlow({
@@ -22,17 +21,17 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Iwon Audiovisual | Impulso para artistas urbanos",
+  title: "Iwon Audiovisual | Landing de venta y presentación de valor",
   description:
-    "Vamos a seleccionar a los 50 mejores artistas y filmarles su disco. Con equipamiento de cine. Plataforma de impulso para artistas urbanos independientes en Argentina.",
+    "Landing de presentación para Iwon Audiovisual, enfocada en mostrar el valor del servicio, el portfolio y el llamado a acción principal.",
   keywords: [
     "productora audiovisual",
+    "landing page",
     "artistas urbanos",
     "videoclips",
     "trap",
     "rap",
     "Argentina",
-    "filmación",
   ],
 };
 
@@ -43,10 +42,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" className={`${barlow.variable} ${barlowCondensed.variable} ${jetbrainsMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
-        {children}
-        <Toaster richColors position="top-right" />
-      </body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
